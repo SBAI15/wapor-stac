@@ -353,24 +353,6 @@
       "title": "Net Primary Production \u2014 L3 Daily 20 m"
     },
     {
-      "rel": "child",
-      "href": "https://SBAI15.github.io/wapor-stac/stac/l3-npp-m/collection.json",
-      "type": "application/json",
-      "title": "Net Primary Production \u2014 L3 Monthly 20 m"
-    },
-    {
-      "rel": "child",
-      "href": "https://SBAI15.github.io/wapor-stac/stac/l3-qual-ndvi-d/collection.json",
-      "type": "application/json",
-      "title": "NDVI Quality Flag \u2014 L3 Dekadal 20 m"
-    },
-    {
-      "rel": "child",
-      "href": "https://SBAI15.github.io/wapor-stac/stac/l3-rsm-d/collection.json",
-      "type": "application/json",
-      "title": "Relative Root-Zone Soil Moisture \u2014 L3 Dekadal 20 m"
-    },
-    {
       "rel": "self",
       "href": "https://SBAI15.github.io/wapor-stac/stac/catalog.json",
       "type": "application/json"
