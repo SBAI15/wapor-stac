@@ -24,7 +24,47 @@
     },
     {
       "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.1998/WAPOR-3.L1-PCP-A.1998.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2000/WAPOR-3.L1-PCP-A.2000.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2002/WAPOR-3.L1-PCP-A.2002.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2003/WAPOR-3.L1-PCP-A.2003.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2004/WAPOR-3.L1-PCP-A.2004.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2009/WAPOR-3.L1-PCP-A.2009.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
       "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2013/WAPOR-3.L1-PCP-A.2013.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2015/WAPOR-3.L1-PCP-A.2015.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-a/WAPOR-3.L1-PCP-A.2016/WAPOR-3.L1-PCP-A.2016.json",
       "type": "application/geo+json"
     },
     {
