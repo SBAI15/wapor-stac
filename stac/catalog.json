@@ -323,12 +323,6 @@
       "title": "Interception \u2014 L3 Annual 20 m"
     },
     {
-      "rel": "child",
-      "href": "https://SBAI15.github.io/wapor-stac/stac/l3-i-d/collection.json",
-      "type": "application/json",
-      "title": "Interception \u2014 L3 Dekadal 20 m"
-    },
-    {
       "rel": "self",
       "href": "https://SBAI15.github.io/wapor-stac/stac/catalog.json",
       "type": "application/json"

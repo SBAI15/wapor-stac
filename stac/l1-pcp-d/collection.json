@@ -559,6 +559,186 @@
     },
     {
       "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-01-D1/WAPOR-3.L1-PCP-D.2001-01-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-01-D2/WAPOR-3.L1-PCP-D.2001-01-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-01-D3/WAPOR-3.L1-PCP-D.2001-01-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-02-D1/WAPOR-3.L1-PCP-D.2001-02-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-02-D2/WAPOR-3.L1-PCP-D.2001-02-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-02-D3/WAPOR-3.L1-PCP-D.2001-02-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-03-D1/WAPOR-3.L1-PCP-D.2001-03-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-03-D2/WAPOR-3.L1-PCP-D.2001-03-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-03-D3/WAPOR-3.L1-PCP-D.2001-03-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-04-D1/WAPOR-3.L1-PCP-D.2001-04-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-04-D2/WAPOR-3.L1-PCP-D.2001-04-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-04-D3/WAPOR-3.L1-PCP-D.2001-04-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-05-D1/WAPOR-3.L1-PCP-D.2001-05-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-05-D2/WAPOR-3.L1-PCP-D.2001-05-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-05-D3/WAPOR-3.L1-PCP-D.2001-05-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-06-D1/WAPOR-3.L1-PCP-D.2001-06-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-06-D2/WAPOR-3.L1-PCP-D.2001-06-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-06-D3/WAPOR-3.L1-PCP-D.2001-06-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-07-D1/WAPOR-3.L1-PCP-D.2001-07-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-07-D2/WAPOR-3.L1-PCP-D.2001-07-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-07-D3/WAPOR-3.L1-PCP-D.2001-07-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-08-D1/WAPOR-3.L1-PCP-D.2001-08-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-08-D2/WAPOR-3.L1-PCP-D.2001-08-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-08-D3/WAPOR-3.L1-PCP-D.2001-08-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-09-D1/WAPOR-3.L1-PCP-D.2001-09-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-09-D2/WAPOR-3.L1-PCP-D.2001-09-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-09-D3/WAPOR-3.L1-PCP-D.2001-09-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-10-D1/WAPOR-3.L1-PCP-D.2001-10-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-10-D2/WAPOR-3.L1-PCP-D.2001-10-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-10-D3/WAPOR-3.L1-PCP-D.2001-10-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-11-D1/WAPOR-3.L1-PCP-D.2001-11-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-11-D2/WAPOR-3.L1-PCP-D.2001-11-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-11-D3/WAPOR-3.L1-PCP-D.2001-11-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-12-D1/WAPOR-3.L1-PCP-D.2001-12-D1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-12-D2/WAPOR-3.L1-PCP-D.2001-12-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2001-12-D3/WAPOR-3.L1-PCP-D.2001-12-D3.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
       "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2002-01-D1/WAPOR-3.L1-PCP-D.2002-01-D1.json",
       "type": "application/geo+json"
     },
@@ -3595,6 +3775,11 @@
     {
       "rel": "item",
       "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2026-11-D2/WAPOR-3.L1-PCP-D.2026-11-D2.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://SBAI15.github.io/wapor-stac/stac/l1-pcp-d/WAPOR-3.L1-PCP-D.2026-11-D3/WAPOR-3.L1-PCP-D.2026-11-D3.json",
       "type": "application/geo+json"
     },
     {
